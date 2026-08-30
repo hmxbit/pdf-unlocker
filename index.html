@@ -312,12 +312,6 @@
             transition: all 0.3s ease;
         }
 
-        .theme-lavender .download-btn { background: linear-gradient(135deg, #6366f1, #a855f7); color: white; }
-        .theme-arctic .download-btn { background: linear-gradient(135deg, #0ea5e9, #14b8a6); color: white; }
-        .theme-velvet .download-btn { background: linear-gradient(135deg, #7c3aed, #db2777); color: white; }
-        .theme-eucalyptus .download-btn { background: linear-gradient(135deg, #14b8a6, #10b981); color: white; }
-        .theme-pearl .download-btn { background: linear-gradient(135deg, #a5b4fc, #22d3ee); color: white; }
-
         .download-btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.2);
@@ -430,8 +424,8 @@
         .theme-eucalyptus .file-name { color: #064e3b; }
         .theme-arctic .file-size { color: #64748b; }
         .theme-eucalyptus .file-size { color: #64748b; }
-        .theme-arctic .download-btn { background: linear-gradient(135deg, #22c55e, #10b981); color: white; }
-        .theme-eucalyptus .download-btn { background: linear-gradient(135deg, #22c55e, #10b981); color: white; }
+        .theme-arctic .download-btn { background: linear-gradient(135deg, #0ea5e9, #14b8a6); color: white; }
+        .theme-eucalyptus .download-btn { background: linear-gradient(135deg, #14b8a6, #10b981); color: white; }
 
         .theme-midnight .app-title { color: #1e293b; }
         .theme-midnight .app-subtitle { color: #64748b; }
@@ -446,7 +440,7 @@
         .theme-midnight .file-preview { background: rgba(255, 255, 255, 0.4); }
         .theme-midnight .file-name { color: #1e293b; }
         .theme-midnight .file-size { color: #64748b; }
-        .theme-midnight .download-btn { background: linear-gradient(135deg, #22c55e, #10b981); color: white; }
+        .theme-midnight .download-btn { background: linear-gradient(135deg, #475569, #64748b); color: white; }
 
         /* Dropzone hover states */
         .theme-lavender .dropzone:hover { border-color: rgba(99, 102, 241, 0.5); }
@@ -547,7 +541,7 @@
 
     <script>
         // Theme configuration - random on every page load
-        const themes = ['lavender', 'arctic', 'velvet', 'eucalyptus', 'pearl'];
+        const themes = ['lavender', 'arctic', 'velvet', 'eucalyptus', 'pearl', 'midnight'];
         const randomTheme = themes[Math.floor(Math.random() * themes.length)];
         document.body.className = `body theme-${randomTheme}`;
 
